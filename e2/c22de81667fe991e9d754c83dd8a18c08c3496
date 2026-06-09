@@ -1,0 +1,25 @@
+packages/cli/src/ui-prompts.ts
+  s_766f903bbf94e0::t_120e61dd5e2db0 87
+.changeset/project-name-undefined-input.md
+  s_766f903bbf94e0::t_8f2fef3c1c86e0 1-5
+packages/cli/src/utils.ts
+  s_766f903bbf94e0::t_ae93c810d5f7db 29-30
+packages/cli/tests/ui-prompts.test.ts
+  s_766f903bbf94e0::t_03832e3324615d 51-59
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.6",
+  "base_commit_sha": "e2c22de81667fe991e9d754c83dd8a18c08c3496",
+  "prompts": {},
+  "sessions": {
+    "s_766f903bbf94e0": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "dcb3af8f-290d-4038-961f-5e81ad7b955f",
+        "model": "gpt-5.5"
+      },
+      "human_author": "dipesh <dipesh.walia@b-yond.com>"
+    }
+  }
+}
